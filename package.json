@@ -1,0 +1,9 @@
+{
+  "name": "mypookies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A one-page pet insurance and wellness demo site",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
